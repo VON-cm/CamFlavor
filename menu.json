@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Eru",
+        "price": 5000,
+        "image": "images/eru.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Ndole",
+        "price": 4500,
+        "image": "images/ndole.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Jollof Rice",
+        "price": 4000,
+        "image": "images/jellof-rice.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Achu",
+        "price": 5500,
+        "image": "images/achu.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Koki",
+        "price": 3000,
+        "image": "images/koki.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Pepper Soup",
+        "price": 3500,
+        "image": "images/pepper-soup.jpg"
+    }
+]

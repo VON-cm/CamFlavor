@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CamFlavors Menu</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">CamFlavors</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="menu-page">
+
+    <div class="section-title">
+        <h2>Cameroonian Menu</h2>
+        <p>
+            Browse dishes 
+        </p>
+    </div>
+
+    <div id="error-message"></div>
+
+    <div class="menu-layout">
+
+        <div class="menu-container">
+
+            <div id="menu-grid" class="menu-grid">
+            </div>
+
+        </div>
+
+        <aside class="order-summary">
+
+            <h3>Order Summary</h3>
+
+            <div id="order-items">
+                <p class="empty-cart">
+                    No items added yet.
+                </p>
+            </div>
+
+            <div class="total-box">
+                <h4>
+                    Total:
+                    <span id="grand-total">0 FCFA</span>
+                </h4>
+            </div>
+            <button id="checkout-btn" class="checkout-btn">
+                Checkout
+            </button>
+
+        </aside>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>
+        CamFlavors - 2026
+    </p>
+</footer>
+
+<script src="app.js"></script>
+<!-- CHECKOUT MODAL -->
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <h2>Order Successful</h2>
+        <p>Delivery On the Way</p>
+        <button id="close-modal">OK</button>
+    </div>
+</div>
+</body>
+</html>
